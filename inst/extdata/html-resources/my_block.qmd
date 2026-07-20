@@ -1,0 +1,5 @@
+::: {.callout-caution}
+## Fim de conteúdo
+
+Você chegou ao fim da versão ONLINE do livro **Questões de R em Concursos Públicos**. O conteúdo integral da obra pode ser adquirido na loja da Amazon como [ebook]( {{< var links.online >}}), livro impresso ([capa tradicional]({{< var links.paperback >}}) e [capa dura]({{< var links.hardcover >}})). A compra do livro é uma ótima maneira de suportar este e outros projetos do autor. 
+:::

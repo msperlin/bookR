@@ -1,0 +1,17 @@
+---
+output: github_document
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE, 
+  results = 'hold',
+  comment = "#>",
+  fig.path = "man/figures/README-",
+  out.width = "100%"
+)
+```
+
+# Repository for R package qrcp
+
+Includes several functions related to the first edition of book. This is not a public document..

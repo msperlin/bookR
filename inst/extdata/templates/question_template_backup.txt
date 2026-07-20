@@ -1,0 +1,30 @@
+### PAR_NUMBER PAR_SECTION
+
+| Informações |             |
+| :---------- | :---------- |
+| Ano         | PAR_YEAR    |
+| Órgão       | PAR_ORGAO   |
+| Cargo       | PAR_CARGO   |
+| Número da questão   | PAR_NUMERO_ORIGINAL   |
+| Tipo de questão   | PAR_TIPO    |
+| Resposta Correta | PAR_RESPOSTA |
+
+
+#### Enunciado
+
+PAR_QUESTION_TEXT
+
+#### Alternativas
+
+PAR_QUESTION_LIST
+
+\\newpage
+
+#### Solução
+
+PAR_SOLUTION
+
+\\newpage
+
+
+

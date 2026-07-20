@@ -1,0 +1,33 @@
+Package: mybooks
+Type: Package
+Title: Data and Functions for Book 
+Version: 0.5
+Date: 2023-01-01
+Author: Marcelo S. Perlin
+Maintainer: Marcelo S. Perlin <marceloperlin@gmail.com>
+Description: Includes functions for retrieving data files from the book and building exercises.
+License: MIT + file LICENSE
+BugReports: https://github.com/msperlin/TODO/issues
+URL: https://github.com/msperlin/TODO/
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.1
+Depends: R (>= 4.0.0)
+Imports: 
+  utils,
+  purrr,
+  cli,
+  fs,
+  httr,
+  knitr,
+  remotes,
+  scales,
+  stringr,
+  glue,
+  readr,
+  exams,
+  quarto,
+  tibble
+Suggests: 
+    ggplot2, testthat, dplyr, httpcode
+Config/testthat/edition: 3
