@@ -1,17 +1,16 @@
-Package: mybooks
+Package: bookR
 Type: Package
-Title: Data and Functions for Book 
+Title: Data and Functions for Book compilation
 Version: 0.5
-Date: 2023-01-01
+Date: 2026-07-01
 Author: Marcelo S. Perlin
 Maintainer: Marcelo S. Perlin <marceloperlin@gmail.com>
 Description: Includes functions for retrieving data files from the book and building exercises.
 License: MIT + file LICENSE
-BugReports: https://github.com/msperlin/TODO/issues
-URL: https://github.com/msperlin/TODO/
+BugReports: https://github.com/msperlin/bookR/issues
+URL: https://github.com/msperlin/bookR/
 Encoding: UTF-8
 LazyData: true
-RoxygenNote: 7.3.1
 Depends: R (>= 4.0.0)
 Imports: 
   utils,
@@ -31,3 +30,4 @@ Imports:
 Suggests: 
     ggplot2, testthat, dplyr, httpcode
 Config/testthat/edition: 3
+Config/roxygen2/version: 8.0.0
